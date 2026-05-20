@@ -1,0 +1,63 @@
+# ============================================
+# .gitignore for M3 (Public Clean Repo)
+# ============================================
+
+# === Data ===
+data/unified/
+data/crop_img/
+data/processed_rag_db/
+data/precomputed/
+data/raw_images/
+data/raw_images_dataset/
+data/predicted_mr_masks*/
+data/landmarks/
+data/atlas_library/
+
+# === Checkpoints ===
+checkpoints/
+
+# === Results ===
+results/
+
+# === Pipeline model weights ===
+pipelines/*/predictions*/
+pipelines/*/*.pth
+
+# === Binary / Large files ===
+*.nii.gz
+*.nii
+*.pth
+*.pt
+*.onnx
+*.tar.gz
+*.zip
+*.npy
+*.index
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Misc ===
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# === Environment ===
+.env
+.venv/
+env/
+venv/
+
+# === IDE ===
+.vscode/
+.idea/
